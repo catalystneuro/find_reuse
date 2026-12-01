@@ -517,6 +517,10 @@
       },
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "note": "This paper mentions its Dandisets explicitly, and 000728 is not one of them.",
+        "call": "neither"
       }
     },
     "10.3389/fnins.2026.1714738": {
@@ -2271,6 +2275,9 @@
       "000166": {
         "note": "This is not data reuse. This is just a figure panel reproduction, which is reprinted exactly.",
         "call": "mention"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1038/s41592-021-01285-2": {
@@ -2441,6 +2448,9 @@
     "10.1101/2023.11.06.565918": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1101/2025.05.23.655705": {
@@ -2457,6 +2467,9 @@
     "10.1101/2025.08.13.670197": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1111/biom.13626": {
@@ -2493,6 +2506,10 @@
       },
       "000022": {
         "call": "ambiguous_reuse"
+      },
+      "000728": {
+        "note": "This paper reused data from the Visual Coding NeuroPixels dataset, indicating Dandiset 000021/000022.",
+        "call": "neither"
       }
     },
     "10.1523/eneuro.0051-23.2023": {
@@ -2513,6 +2530,9 @@
     "10.1523/eneuro.0352-23.2024": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.3389/fncir.2025.1542332": {
@@ -2542,6 +2562,9 @@
     "10.64898/2026.10.07.757489": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.7554/elife.51675": {
@@ -2761,11 +2784,27 @@
     "10.1016/j.jmva.2024.105335": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "note": "This paper reused data from Visual Coding Neuropixels, indicating Dandiset 000021/000022.",
+        "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper reused data from Visual Coding Neuropixels, indicating Dandiset 000021/000022."
       }
     },
     "10.1016/j.neuron.2025.11.005": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "note": "This paper reused data from the Allen Institute Visual Coding Neuropixels dataset, indicating 000021/000022.",
+        "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper reused data from the Allen Institute Visual Coding Neuropixels dataset, indicating 000021/000022."
       }
     },
     "10.1038/s41467-022-29200-z": {
@@ -2782,11 +2821,18 @@
       },
       "000022": {
         "call": "ambiguous_reuse"
+      },
+      "000728": {
+        "note": "This paper reused data from the Allen Institute Visual Coding Neuropixels dataset, indicating 000021/000022.",
+        "call": "neither"
       }
     },
     "10.1038/s41593-025-02128-5": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1038/s42256-021-00342-x": {
@@ -2867,11 +2913,17 @@
       },
       "000022": {
         "call": "ambiguous_reuse"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1101/2024.10.24.620142": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1101/2025.08.01.668071": {
@@ -2895,6 +2947,9 @@
     "10.1101/2025.10.29.685363": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1101/2025.11.05.686897": {
@@ -2906,6 +2961,10 @@
       },
       "000022": {
         "call": "ambiguous_reuse"
+      },
+      "000728": {
+        "note": "This paper is unclear.",
+        "call": "unsure"
       }
     },
     "10.1103/physreve.106.054313": {
@@ -2916,6 +2975,9 @@
     "10.1109/access.2021.3081118": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1117/12.2677945": {
@@ -2974,6 +3036,9 @@
     "10.1371/journal.pcbi.1014123": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1371/journal.pone.0356243": {
@@ -4334,6 +4399,18 @@
       "000711": {
         "call": "reuse"
       }
+    },
+    "10.1101/2025.03.03.641129": {
+      "000728": {
+        "note": "Preprint duplicate of https://doi.org/10.1038/s41592-026-03183-x",
+        "call": "neither"
+      }
+    },
+    "10.1609/aaai.v39i1.32111": {
+      "000728": {
+        "note": "The Allen Brain Observatory is only mentioned in contrast with the Sensorium 2023 dataset, which is the one that was actually reanalyzed in this paper. ",
+        "call": "mention"
+      }
     }
   },
   "added": {
@@ -4401,6 +4478,16 @@
     "10.7554/elife.110966": {
       "000713": {
         "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
+      }
+    },
+    "10.1016/j.jmva.2024.105335": {
+      "000021": {
+        "dandiset_name": "Allen Institute - Visual Coding - Neuropixels (Brain Observatory 1.1 Stimulus Set)"
+      }
+    },
+    "10.1016/j.neuron.2025.11.005": {
+      "000021": {
+        "dandiset_name": "Allen Institute - Visual Coding - Neuropixels (Brain Observatory 1.1 Stimulus Set)"
       }
     }
   }
