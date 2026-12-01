@@ -79,6 +79,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1038/s41592-024-02232-7": {
@@ -106,6 +109,26 @@
       "000409": {
         "call": "reuse",
         "note": "Obtained from the IBL ONE API, not DANDI. DANDI:000409 mirrors this data."
+      },
+      "000022": {
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
+        "call": "ambiguous_reuse"
+      },
+      "000045": {
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
+        "call": "ambiguous_reuse"
+      },
+      "000021": {
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
+        "call": "ambiguous_reuse"
+      },
+      "000149": {
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
+        "call": "ambiguous_reuse"
+      },
+      "000713": {
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
+        "call": "reuse"
       }
     },
     "10.1038/s41597-025-06285-x": {
@@ -179,6 +202,9 @@
       "000021": {
         "note": "This paper definitely reused data from DANDI set 000021, but it appears they used the Allen SDK, not DANDI directly. ",
         "call": "reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.17605/osf.io/pbu8x": {
@@ -251,6 +277,14 @@
       },
       "000056": {
         "call": "reuse"
+      },
+      "000021": {
+        "note": "This paper specifically mentions Dandisets 000021 and 000207.",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "This paper specifically mentions Dandisets 000021 and 000207.",
+        "call": "neither"
       }
     },
     "10.7554/elife.89421": {
@@ -997,6 +1031,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1038/s41593-024-01774-5": {
@@ -1065,6 +1102,9 @@
         "call": "reuse"
       },
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -1394,6 +1434,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2024.03.06.583699": {
@@ -1506,6 +1549,9 @@
         "call": "reuse"
       },
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -1696,6 +1742,9 @@
         "call": "reuse"
       },
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -2027,6 +2076,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1103/6wgv-b9m6": {
@@ -2277,6 +2329,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1038/s41592-025-02621-6": {
@@ -2344,6 +2399,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2021.06.16.448730": {
@@ -2375,6 +2433,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2023.11.06.565918": {
@@ -2387,6 +2448,9 @@
         "call": "neither"
       },
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -2426,6 +2490,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1523/eneuro.0051-23.2023": {
@@ -2451,6 +2518,14 @@
     "10.3389/fncir.2025.1542332": {
       "000050": {
         "call": "neither"
+      },
+      "000022": {
+        "note": "This paper reused data from the Allen Brain Observatory's two-photon dataset (i.e., either Visual Coding 2P or Visual Behavior 2P), neither of which correspond to Dandiset 000022.",
+        "call": "neither"
+      },
+      "000728": {
+        "note": "This paper reused data from the Allen Brain Observatory's two-photon dataset (i.e., either Visual Coding 2P or Visual Behavior 2P).",
+        "call": "ambiguous_reuse"
       }
     },
     "10.52202/085713-4377": {
@@ -2458,6 +2533,9 @@
         "call": "neither"
       },
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -2476,7 +2554,12 @@
         "call": "neither"
       },
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "reuse",
+        "note": "This paper mentions both the Brain Observatory dataset and the functional connectivity dataset. "
+      },
+      "000022": {
+        "note": "This paper mentions both the Brain Observatory dataset and the functional connectivity dataset. ",
+        "call": "reuse"
       }
     },
     "10.7554/elife.85069": {
@@ -2484,6 +2567,9 @@
         "call": "neither"
       },
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -2690,6 +2776,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1038/s41593-025-02128-5": {
@@ -2705,6 +2794,14 @@
     "10.1093/bioinformatics/btae177": {
       "000050": {
         "call": "neither"
+      },
+      "000022": {
+        "note": "These are calcium images indicating visual coding 2P rather than Neuropixels.",
+        "call": "neither"
+      },
+      "000728": {
+        "note": "These are calcium images indicating visual coding 2P rather than Neuropixels.",
+        "call": "reuse"
       }
     },
     "10.1101/2021.01.04.425277": {
@@ -2734,6 +2831,9 @@
       "000021": {
         "note": "Ambiguous visual coding.",
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2024.06.24.600438": {
@@ -2761,6 +2861,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2024.10.24.620142": {
@@ -2771,6 +2874,9 @@
     "10.1101/2025.08.01.668071": {
       "000050": {
         "call": "neither"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2025.08.08.669442": {
@@ -2793,6 +2899,9 @@
         "call": "neither"
       },
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -2822,6 +2931,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1009212": {
@@ -2829,6 +2941,9 @@
         "call": "neither"
       },
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -2848,6 +2963,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1014123": {
@@ -2860,6 +2978,9 @@
         "call": "neither"
       },
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -2879,6 +3000,9 @@
       },
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.3389/fncel.2023.1238777": {
@@ -2896,6 +3020,9 @@
         "call": "neither"
       },
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3485,16 +3612,29 @@
     },
     "10.1038/s41586-025-09544-4": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "This paper specifically mentions the functional connectivity stimulus subset, indicating Dandiset 000022."
+      },
+      "000022": {
+        "note": "This paper specifically mentions the functional connectivity stimulus subset, indicating Dandiset 000022.",
+        "call": "reuse"
       }
     },
     "10.1038/s41586-026-10481-z": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022."
+      },
+      "000022": {
+        "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022.",
+        "call": "reuse"
       }
     },
     "10.1038/s41593-025-02004-2": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3512,71 +3652,114 @@
       "000021": {
         "note": "This paper mentions Dandiset 000021 by number.",
         "call": "reuse"
+      },
+      "000022": {
+        "note": "This paper mentions Dandiset 000021 by number.",
+        "call": "neither"
       }
     },
     "10.1038/s41598-021-95037-z": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1038/s42003-023-04511-z": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1038/s42003-024-06228-z": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1038/s43588-021-00183-z": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1073/pnas.2305297121": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1073/pnas.2313048121": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1088/1741-2552/ae5ea5": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1088/1742-6596/3147/1/012026": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1093/nsr/nwag420": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1093/pnasnexus/pgae010": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2021.06.09.447638": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1101/2021.06.11.447904": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2021.07.07.451504": {
       "000021": {
         "note": "Visual coding neuropixels",
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3593,25 +3776,40 @@
     "10.1101/2021.08.22.457198": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2023.06.27.546669": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1101/2023.08.08.552512": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2023.09.15.558038": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2024.07.09.602783": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3623,20 +3821,38 @@
     "10.1101/2024.08.21.608969": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2024.08.30.610535": {
       "000021": {
+        "call": "ambiguous_reuse",
+        "note": "This paper reused data from both visual coding neuropixels and visual behavior neuropixels."
+      },
+      "000022": {
+        "note": "This paper reused data from both visual coding neuropixels and visual behavior neuropixels.",
         "call": "ambiguous_reuse"
+      },
+      "000713": {
+        "call": "reuse",
+        "note": "This paper reused data from both visual coding neuropixels and visual behavior neuropixels."
       }
     },
     "10.1101/2024.11.17.623635": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2024.11.28.625852": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3661,15 +3877,30 @@
     "10.1109/mwscas53549.2025.11244537": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1126/sciadv.adv5651": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "This paper indicates visual behavior neuropixels, which indicates Dandiset 000713."
+      },
+      "000022": {
+        "note": "This paper indicates visual behavior neuropixels, which indicates Dandiset 000713. ",
+        "call": "neither"
+      },
+      "000713": {
+        "call": "reuse",
+        "note": "This paper indicates visual behavior neuropixels, which indicates Dandiset 000713."
       }
     },
     "10.1152/jn.00066.2022": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3696,100 +3927,164 @@
     "10.1371/journal.pcbi.1008386": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1009601": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1009642": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1010764": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1011335": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1011830": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1012297": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1013136": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1013138": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1523/eneuro.0073-22.2022": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1523/jneurosci.0808-22.2022": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1523/jneurosci.1895-20.2021": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.1523/jneurosci.2158-23.2024": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1609/aaai.v37i1.25073": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.32470/ccn.2023.1364-0": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "reuse",
+        "note": "This paper mentions they analyzed the Brain Observatory 1.1 subset, indicating they used data from Dandiset 000021."
+      },
+      "000022": {
+        "note": "This paper mentions they analyzed the Brain Observatory 1.1 subset, indicating they used data from Dandiset 000021.",
+        "call": "neither"
       }
     },
     "10.3389/fncom.2023.1040629": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.3389/fncom.2023.1269019": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "reuse",
+        "note": "This paper indicates that they used data from both the Brain Observatory 1.1 stimulus set and the functional connectivity stimulus set."
+      },
+      "000022": {
+        "note": "This paper indicates that they used data from both the Brain Observatory 1.1 stimulus set and the functional connectivity stimulus set.",
+        "call": "reuse"
       }
     },
     "10.3389/fncom.2025.1715136": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.3389/fninf.2024.1448161": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.3390/math14010031": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3814,20 +4109,32 @@
     "10.51628/001c.90831": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.52202/085713-2667": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.52202/085713-3968": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.64898/2026.02.04.703681": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3852,15 +4159,29 @@
     "10.64898/2026.03.06.710130": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.64898/2026.03.09.710501": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "reuse",
+        "note": "This paper indicates they reused data from both the Brain Observatory and functional connectivity subsets. "
+      },
+      "000022": {
+        "note": "This paper indicates they reused data from both the Brain Observatory and functional connectivity subsets. ",
+        "call": "reuse"
+      },
+      "000166": {
+        "call": "reuse"
       }
     },
     "10.64898/2026.05.27.728158": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3868,15 +4189,24 @@
       "000021": {
         "note": "It's not clear to me whether this paper reused data from Siegle et al. (2021) or just numbers from the paper.",
         "call": "unsure"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.64898/2026.09.03.749154": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.64898/2026.09.29.754885": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3898,25 +4228,46 @@
       "000021": {
         "note": "Neuropixels Visual Coding",
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.7554/elife.110966": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "This paper reused data from the NeuroPixels visual behavior dataset, indicating Dandiset 000713."
+      },
+      "000022": {
+        "note": "This paper reused data from the NeuroPixels visual behavior dataset, indicating Dandiset 000713. ",
+        "call": "neither"
+      },
+      "000713": {
+        "call": "reuse",
+        "note": "This paper reused data from the NeuroPixels visual behavior dataset, indicating Dandiset 000713."
       }
     },
     "10.7554/elife.61834": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
     "10.7554/elife.71969": {
       "000021": {
         "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.7554/elife.85488": {
       "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
         "call": "ambiguous_reuse"
       }
     },
@@ -3928,6 +4279,27 @@
       "000022": {
         "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022. ",
         "call": "reuse"
+      }
+    },
+    "10.1101/2020.09.24.311118": {
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1101/2023.01.17.524451": {
+      "000022": {
+        "note": "This paper reanalyzed data from a previous paper from the same lab, which really has nothing to do with the visual coding Neuropixels project, and Siegle et al. (2021) is only referenced as a mention in the introduction.",
+        "call": "mention"
+      }
+    },
+    "10.1101/2025.06.30.662469": {
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.7554/elife.87169": {
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     }
   },
@@ -3981,6 +4353,21 @@
     "10.7554/elife.69068": {
       "000728": {
         "dandiset_name": "Allen Institute - Visual Coding - Optical Physiology"
+      }
+    },
+    "10.1101/2024.08.30.610535": {
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
+      }
+    },
+    "10.1126/sciadv.adv5651": {
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
+      }
+    },
+    "10.7554/elife.110966": {
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
       }
     }
   }
