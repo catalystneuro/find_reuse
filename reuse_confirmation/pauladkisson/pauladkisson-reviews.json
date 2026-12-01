@@ -4411,6 +4411,42 @@
         "note": "The Allen Brain Observatory is only mentioned in contrast with the Sensorium 2023 dataset, which is the one that was actually reanalyzed in this paper. ",
         "call": "mention"
       }
+    },
+    "10.1016/j.crmeth.2025.101167": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.heliyon.2023.e20639": {
+      "000020": {
+        "note": "I think this one is just a background mention, but it's a little unclear, so I'm going to label this as unsure and do some more digging later.",
+        "call": "unsure"
+      }
+    },
+    "10.1038/s41380-023-02153-5": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41467-023-37477-x": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41586-022-04915-7": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41586-025-08805-6": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s42003-021-02807-6": {
+      "000020": {
+        "call": "reuse"
+      }
     }
   },
   "added": {
