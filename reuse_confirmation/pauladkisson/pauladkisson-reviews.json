@@ -514,6 +514,10 @@
     "10.7554/elife.110170": {
       "000409": {
         "call": "reuse"
+      },
+      "000021": {
+        "note": "This paper reuses data from other sources and only mentions Siegle et al for quality control.",
+        "call": "mention"
       }
     },
     "10.7554/elife.93060": {
@@ -1913,6 +1917,14 @@
     "10.7554/elife.101506": {
       "000017": {
         "call": "reuse"
+      },
+      "000021": {
+        "note": "This paper specifically mentions using both the Brain Observatory 1.1 stimulus set and the functional connectivity dataset. ",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "This paper specifically mentions using both the Brain Observatory 1.1 stimulus set and the functional connectivity dataset. ",
+        "call": "reuse"
       }
     },
     "10.7554/elife.101850": {
@@ -2462,11 +2474,17 @@
     "10.7554/elife.77907": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.7554/elife.85069": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1038/s41593-025-02168-x": {
@@ -2894,6 +2912,18 @@
     "10.7554/elife.69068": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "note": "This paper used data both from visual coding Neuropixels and visual coding 2P. ",
+        "call": "ambiguous_reuse"
+      },
+      "000728": {
+        "call": "reuse",
+        "note": "This paper used data both from visual coding Neuropixels and visual coding 2P."
+      },
+      "000022": {
+        "note": "This paper used data both from visual coding Neuropixels and visual coding 2P. ",
+        "call": "ambiguous_reuse"
       }
     },
     "10.7554/elife.73783": {
@@ -3863,6 +3893,42 @@
         "note": "\"The datasets used herein are publicly available through the OpenScope program at https://doi.org/10.48324/dandi.000690/0.250326.0015.\"\n\nSiegle et al. is just a mention.",
         "call": "mention"
       }
+    },
+    "10.7554/elife.105162": {
+      "000021": {
+        "note": "Neuropixels Visual Coding",
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.7554/elife.110966": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.7554/elife.61834": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.7554/elife.71969": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.7554/elife.85488": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.7554/elife.95449": {
+      "000021": {
+        "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022. ",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022. ",
+        "call": "reuse"
+      }
     }
   },
   "added": {
@@ -3910,6 +3976,11 @@
     "10.64898/2026.10.05.756590": {
       "000690": {
         "dandiset_name": "Allen Institute Openscope - Vision2Hippocampus project"
+      }
+    },
+    "10.7554/elife.69068": {
+      "000728": {
+        "dandiset_name": "Allen Institute - Visual Coding - Optical Physiology"
       }
     }
   }
