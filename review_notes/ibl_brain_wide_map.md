@@ -19,8 +19,7 @@ Figshare, which still counts as reuse. Call the pairs this way:
 | The paper says it used | 000409 | 000149 | 000045 |
 |---|---|---|---|
 | Brain Wide Map neural data, or IBL Neuropixels or electrophysiology data | Reuse | Neither | Neither |
-| IBL behavioral data only, from the behavior paper or its Figshare release | Neither | Neither | Reuse |
-| IBL behavioral data only, with nothing that says which release | Ambiguous Reuse | Neither | Ambiguous Reuse |
+| IBL behavioral data only | Neither | Neither | Reuse |
 
 Call 000149 **Reuse** only when the paper names it. A paper that cites the
 Brain Wide Map paper only as background is a **Mention** on 000409.
