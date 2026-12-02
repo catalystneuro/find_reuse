@@ -4447,6 +4447,74 @@
       "000020": {
         "call": "reuse"
       }
+    },
+    "10.1038/s43588-021-00185-x": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1073/pnas.2500048122": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2023.08.09.552547": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2024.12.05.627057": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2024.12.30.630728": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.02.11.637559": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.02.26.640383": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.03.25.645203": {
+      "000020": {
+        "note": "This paper cites the \"Allen Cell Type [sic] database\" (should be Allen Cell Types Database) and references Gouwens et al. 2019 and Gouwens et al. 2020 in connection with that database. So maybe they are the same after all... warrants further investigation.",
+        "call": "unsure"
+      }
+    },
+    "10.1111/rssc.12494": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1186/s13073-023-01248-6": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1371/journal.pcbi.1011509": {
+      "000020": {
+        "note": "This is going to depend on the relationship between the Allen Cell Types database, Gouwens et al. 2020, and Dandiset 000020.",
+        "call": "unsure"
+      }
+    },
+    "10.35376/10324/55194": {
+      "000020": {
+        "note": "This is going to depend on the relationship between the Allen Cell Types database, Gouwens et al. 2020, and Dandiset 000020.",
+        "call": "unsure"
+      }
+    },
+    "10.64898/2026.07.09.737344": {
+      "000020": {
+        "call": "reuse"
+      }
     }
   },
   "added": {
