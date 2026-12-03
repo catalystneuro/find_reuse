@@ -2285,7 +2285,8 @@
         "call": "neither"
       },
       "000021": {
-        "call": "unsure"
+        "call": "ambiguous_reuse",
+        "note": "Visual Coding Neuropixels"
       }
     },
     "10.1038/s42003-026-10144-9": {
@@ -2966,8 +2967,8 @@
         "call": "ambiguous_reuse"
       },
       "000728": {
-        "note": "This paper is unclear.",
-        "call": "unsure"
+        "call": "reuse",
+        "note": "This paper clearly reused 2p data from the Allen Institute. The content of the data makes it clear that it is indeed the Visual Coding 2P project: Specifically all 13 Cre lines are named in the paper and present in the dataset (although the session/subject counts don't match)."
       }
     },
     "10.1103/physreve.106.054313": {
@@ -3402,12 +3403,12 @@
     },
     "10.1016/j.celrep.2025.115385": {
       "000021": {
-        "note": "This paper just says they used a dataset from the Allen Institute. Could be visual coding neural pixels or something else entirely.",
-        "call": "unsure"
+        "note": "Based on Supplemental Figure S3, this paper reused data from Visual Coding Neuropixels.",
+        "call": "ambiguous_reuse"
       },
       "000022": {
-        "note": "This paper just says they used a dataset from the Allen Institute. Could be visual coding neural pixels or something else entirely. ",
-        "call": "unsure"
+        "note": "Based on Supplemental Figure S3, this paper reused data from Visual Coding Neuropixels.",
+        "call": "ambiguous_reuse"
       }
     },
     "10.1016/j.celrep.2025.115547": {
@@ -4261,8 +4262,8 @@
     },
     "10.64898/2026.07.14.732589": {
       "000021": {
-        "note": "It's not clear to me whether this paper reused data from Siegle et al. (2021) or just numbers from the paper.",
-        "call": "unsure"
+        "call": "ambiguous_reuse",
+        "note": "This paper clearly reused data from Allen's Visual Coding Neural Pixels, since they cited the Allen SDK and picked units by a quality metric, indicating that they didn't just grab the numbers from the paper."
       },
       "000022": {
         "call": "ambiguous_reuse"
@@ -4425,8 +4426,8 @@
     },
     "10.1016/j.heliyon.2023.e20639": {
       "000020": {
-        "note": "I think this one is just a background mention, but it's a little unclear, so I'm going to label this as unsure and do some more digging later.",
-        "call": "unsure"
+        "call": "unsure",
+        "note": "This paper is genuinely unclear. It clearly reused data from the Allen Cell Types Database, which could include Dandiset 20, but they don't indicate which particular project they used. Gouwens et al. (2020) is only cited as background to support the point that GABAergic cell types differ in physiological function. So, I am leaving it as unsure."
       }
     },
     "10.1038/s41380-023-02153-5": {
@@ -4491,8 +4492,8 @@
     },
     "10.1101/2025.03.25.645203": {
       "000020": {
-        "note": "This paper cites the \"Allen Cell Type [sic] database\" (should be Allen Cell Types Database) and references Gouwens et al. 2019 and Gouwens et al. 2020 in connection with that database. So maybe they are the same after all... warrants further investigation.",
-        "call": "unsure"
+        "call": "mention",
+        "note": "This paper reused data from the Allen Cell Types database. However, it lists each cell type it used and the appropriate paper that that cell type corresponds to in a table, which does not include Gouwens et al. 2020. All of the references to Gouwens et al. 2020: there are two in the introduction, which are background mentions, and one in the database section, but it simply references the paper as another example of a group that analyzed data from the Allen Cell Types database, making this a mention. "
       }
     },
     "10.1111/rssc.12494": {
@@ -4507,13 +4508,13 @@
     },
     "10.1371/journal.pcbi.1011509": {
       "000020": {
-        "note": "This is going to depend on the relationship between the Allen Cell Types database, Gouwens et al. 2020, and Dandiset 000020.",
-        "call": "unsure"
+        "call": "unsure",
+        "note": "This paper definitely reused data from the Allen Cell Types database, but it is genuinely unclear whether or not that included the data from Gouwens et al. (2020). The only citation of Gouwens et al. (2020) is in the intro."
       }
     },
     "10.35376/10324/55194": {
       "000020": {
-        "note": "This is going to depend on the relationship between the Allen Cell Types database, Gouwens et al. 2020, and Dandiset 000020.",
+        "note": "This paper definitely reused data from the Allen Cell Types database, but it is genuinely unclear whether or not that included the data from Gouwens et al. (2020). The only citation of Gouwens et al. (2020) is in the intro.",
         "call": "unsure"
       }
     },
@@ -5055,8 +5056,8 @@
     },
     "10.64898/2026.10.01.755588": {
       "000574": {
-        "note": "The paper says that the Boran et al. paper used a subset of the Dimakopoulos et al. paper's dataset, but it's not anywhere on DANDI, so this is going to require further investigation.",
-        "call": "unsure"
+        "call": "reuse",
+        "note": "This paper reanalyzed DANDI data from the OpenNeuro dataset 004752, which corresponds to a superset of the DANDI dataset 000574. (9 subjects shared). Based on the usual policy, this counts as reuse."
       }
     },
     "10.7554/elife.108159": {
