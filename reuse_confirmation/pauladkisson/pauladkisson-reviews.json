@@ -4515,6 +4515,223 @@
       "000020": {
         "call": "reuse"
       }
+    },
+    "10.1016/j.cub.2024.05.048": {
+      "000056": {
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.isci.2024.111585": {
+      "000402": {
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.isci.2026.115976": {
+      "000149": {
+        "note": "This paper reused data from the IBL Brainwide Map, indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000045": {
+        "note": "This paper reused data from the IBL Brainwide Map, indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from the IBL Brainwide Map, indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.neuroimage.2021.118485": {
+      "000056": {
+        "note": "This paper got their data from CRCNS rather than DANDI.",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.neuron.2025.02.006": {
+      "000251": {
+        "note": "This paper reused data from Eshel et al. (2015) and Dabney et al. (2020), whereas Kim et al. (2020) is just a background mention.",
+        "call": "mention"
+      }
+    },
+    "10.1016/j.xcrp.2026.103550": {
+      "000017": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41467-024-49703-1": {
+      "000056": {
+        "note": "This paper reused data from CRCNS rather than DANDI.",
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41467-025-64231-2": {
+      "000618": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41586-026-10350-9": {
+      "000149": {
+        "note": "This paper reused data from IBL Brainwide Map, indicating Dandiset 000409. ",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from IBL Brainwide Map, indicating Dandiset 000409. ",
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41586-026-10528-1": {
+      "000044": {
+        "note": "This paper reused data from CRCNS rather than DANDI.",
+        "call": "reuse"
+      },
+      "000054": {
+        "note": "This paper actually reused data from DANDI.",
+        "call": "reuse"
+      },
+      "000128": {
+        "note": "This Dandiset is mentioned explicitly.",
+        "call": "reuse"
+      },
+      "000129": {
+        "note": "This DANDI set is mentioned explicitly.",
+        "call": "reuse"
+      },
+      "000127": {
+        "note": "This DANDI set is mentioned explicitly.",
+        "call": "reuse"
+      },
+      "000138": {
+        "note": "Given that the other MC_Maze Dandisets are mentioned explicitly in this paper, this Dandiset was probably not used.",
+        "call": "neither"
+      },
+      "000139": {
+        "note": "Given that the other MC_Maze Dandisets are mentioned explicitly in this paper, this Dandiset was probably not used.",
+        "call": "neither"
+      },
+      "000140": {
+        "note": "Given that the other MC_Maze Dandisets are mentioned explicitly in this paper, this Dandiset was probably not used.",
+        "call": "neither"
+      },
+      "001055": {
+        "note": "Given that the other MC_Maze Dandisets are mentioned explicitly in this paper, this Dandiset was probably not used.",
+        "call": "neither"
+      }
+    },
+    "10.1038/s41592-022-01675-0": {
+      "000128": {
+        "note": "As far as I can tell, \"neural population dynamics during reaching\" is not even cited by this paper. Not sure what happened here.",
+        "call": "neither"
+      },
+      "000138": {
+        "note": "As far as I can tell, \"neural population dynamics during reaching\" is not even cited by this paper. Not sure what happened here.",
+        "call": "neither"
+      },
+      "000139": {
+        "note": "As far as I can tell, \"neural population dynamics during reaching\" is not even cited by this paper. Not sure what happened here.",
+        "call": "neither"
+      },
+      "000140": {
+        "note": "As far as I can tell, \"neural population dynamics during reaching\" is not even cited by this paper. Not sure what happened here.",
+        "call": "neither"
+      }
+    },
+    "10.1038/s41592-026-03183-x": {
+      "000168": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41593-025-02190-z": {
+      "000017": {
+        "note": "This model reasoning is completely unrelated to the Steinmetz et al. 2019 paper and only discusses the IBL brain-wide map, which is a good example of how models get confused when data is reused from a different source. ",
+        "call": "mention"
+      },
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2023.09.21.558869": {
+      "000045": {
+        "call": "neither"
+      },
+      "000409": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2024.11.05.622159": {
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.07.11.664420": {
+      "000045": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.52202/085713-2644": {
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      },
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      }
+    },
+    "10.64898/2025.12.20.695676": {
+      "000409": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s43588-025-00915-5": {
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000017": {
+        "call": "reuse"
+      },
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2023.12.22.572441": {
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41467-024-51393-8": {
+      "000409": {
+        "note": "This paper mentions that they only used the behavioral data from the IBL brain-wide map, indicating Dandiset 000045.",
+        "call": "neither"
+      },
+      "000045": {
+        "note": "This paper mentions that they only used the behavioral data from the IBL brain-wide map, indicating Dandiset 000045.",
+        "call": "reuse"
+      }
     }
   },
   "added": {
