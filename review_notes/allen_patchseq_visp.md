@@ -41,5 +41,10 @@ Call the pair this way:
 | The paper says it used | 000020 |
 |---|---|
 | Electrophysiology from Mouse PatchSeq VIS: Patch-seq data, or Allen Cell Types data with Gouwens et al. 2020 or the Mouse Patch-seq dataset cited as the source | Reuse |
-| Only the morphology or transcriptomics from Mouse PatchSeq VIS | Mention |
+| Only the morphology or transcriptomics from Mouse PatchSeq VIS | Neither |
 | Allen Cell Types data with Gouwens et al. 2019 or celltypes.brain-map.org cited as the source, and Gouwens et al. 2020 cited only as background | Mention |
+
+A paper that used only the morphology or transcriptomics did reuse data from
+Gouwens et al. 2020, but not data that 000020 holds. The citing paper's text
+cannot show what the dandiset holds, so the pair is a pipeline error, not a
+model error.
