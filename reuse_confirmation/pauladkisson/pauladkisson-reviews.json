@@ -113,20 +113,20 @@
         "note": "Obtained from the IBL ONE API, not DANDI. DANDI:000409 mirrors this data."
       },
       "000022": {
-        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL brain-wide map dataset.",
         "call": "ambiguous_reuse"
       },
       "000045": {
-        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
-        "call": "ambiguous_reuse"
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL brain-wide map dataset.",
+        "call": "neither"
       },
       "000021": {
-        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL brain-wide map dataset.",
         "call": "ambiguous_reuse"
       },
       "000149": {
-        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
-        "call": "ambiguous_reuse"
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL brain-wide map dataset.",
+        "call": "neither"
       },
       "000713": {
         "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
@@ -591,8 +591,8 @@
         "call": "reuse"
       },
       "000020": {
-        "note": "This paper clearly reused data from the Allen Cell Types Database, which, as far as I can tell, does not correspond to Dandiset number 20.",
-        "call": "neither"
+        "note": "This paper definitely reused data from the Allen Cell Types database, but it is genuinely unclear whether or not that included the data from Gouwens et al. (2020). The only citation of Gouwens et al. (2020) is in the intro.",
+        "call": "unsure"
       },
       "000022": {
         "note": "Dandiset 000021",
@@ -3676,8 +3676,8 @@
     },
     "10.1007/s12021-025-09761-2": {
       "000020": {
-        "note": "This paper clearly reused data from the Allen Cell Types Database, which, as far as I can tell, does not correspond to Dandiset number 20.",
-        "call": "neither"
+        "note": "\"In this study, we carried out a benchmark of synthetic data augmentation for neuronal subtype prediction using the Allen Cell\nTypes mouse dataset, in which each neuron is annotated by intrinsic electrophysiology alone or by\njoint morphology plus electrophysiology (Gouwens et al., 2019, 2020).\" -- The citation of Gouwens et al. (2020) alongside the Allen Cell Types mouse dataset indicates that they reused data from that project specifically and includes electrophysiology, making this reuse. ",
+        "call": "reuse"
       }
     },
     "10.1016/j.bpj.2024.01.025": {
@@ -3695,6 +3695,10 @@
       "000022": {
         "note": "This paper reused data from Visual Behavior Neuropixels, which corresponds to Dandiset 000713.",
         "call": "neither"
+      },
+      "000713": {
+        "call": "reuse",
+        "note": "This paper reused data from Visual Behavior Neuropixels, which corresponds to Dandiset 000713."
       }
     },
     "10.1038/s41467-025-66669-w": {
@@ -4613,15 +4617,15 @@
     },
     "10.1016/j.isci.2026.115976": {
       "000149": {
-        "note": "This paper reused data from the IBL Brainwide Map, indicating Dandiset 000409.",
+        "note": "This paper reused data from the IBL Brainwide Map and Reproducible behavior dataset, indicating both Dandiset 000409 and 000045.",
         "call": "neither"
       },
       "000045": {
-        "note": "This paper reused data from the IBL Brainwide Map, indicating Dandiset 000409.",
-        "call": "neither"
+        "note": "This paper reused data from the IBL Brainwide Map and Reproducible behavior dataset, indicating both Dandiset 000409 and 000045.",
+        "call": "reuse"
       },
       "000409": {
-        "note": "This paper reused data from the IBL Brainwide Map, indicating Dandiset 000409.",
+        "note": "This paper reused data from the IBL Brainwide Map and Reproducible behavior dataset, indicating both Dandiset 000409 and 000045.",
         "call": "reuse"
       }
     },
@@ -5233,6 +5237,11 @@
     "10.64898/2025.12.31.697246": {
       "000409": {
         "dandiset_name": "IBL - Brain Wide Map"
+      }
+    },
+    "10.1016/j.celrep.2024.114763": {
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
       }
     }
   }
