@@ -44,6 +44,14 @@
     "10.1038/s41467-026-68893-4": {
       "000713": {
         "call": "reuse"
+      },
+      "000021": {
+        "note": "This paper directly mentions Dandiset 000713 rather than Dandiset 000021 or 000022. ",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "This paper directly mentions Dandiset 000713 rather than Dandiset 000021 or 000022. ",
+        "call": "neither"
       }
     },
     "10.1038/s41583-026-01042-4": {
@@ -68,6 +76,14 @@
       },
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
       }
     },
     "10.1038/s41592-024-02232-7": {
@@ -95,6 +111,26 @@
       "000409": {
         "call": "reuse",
         "note": "Obtained from the IBL ONE API, not DANDI. DANDI:000409 mirrors this data."
+      },
+      "000022": {
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL brain-wide map dataset.",
+        "call": "ambiguous_reuse"
+      },
+      "000045": {
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL brain-wide map dataset.",
+        "call": "neither"
+      },
+      "000021": {
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL brain-wide map dataset.",
+        "call": "ambiguous_reuse"
+      },
+      "000149": {
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL brain-wide map dataset.",
+        "call": "neither"
+      },
+      "000713": {
+        "note": "This paper reused data from both the visual behavior dataset and the visual coding dataset and the IBL behavioral dataset.",
+        "call": "reuse"
       }
     },
     "10.1038/s41597-025-06285-x": {
@@ -166,8 +202,12 @@
     },
     "10.1523/jneurosci.1350-21.2021": {
       "000021": {
-        "note": "This paper definitely reused data from DANDI set 000021, but it appears they used the Allen SDK, not DANDI directly. ",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only.",
         "call": "reuse"
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
       }
     },
     "10.17605/osf.io/pbu8x": {
@@ -240,6 +280,14 @@
       },
       "000056": {
         "call": "reuse"
+      },
+      "000021": {
+        "note": "This paper specifically mentions Dandisets 000021 and 000207.",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "This paper specifically mentions Dandisets 000021 and 000207.",
+        "call": "neither"
       }
     },
     "10.7554/elife.89421": {
@@ -472,6 +520,10 @@
       },
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "note": "This paper mentions its Dandisets explicitly, and 000728 is not one of them.",
+        "call": "neither"
       }
     },
     "10.3389/fnins.2026.1714738": {
@@ -503,6 +555,10 @@
     "10.7554/elife.110170": {
       "000409": {
         "call": "reuse"
+      },
+      "000021": {
+        "note": "This paper reuses data from other sources and only mentions Siegle et al for quality control.",
+        "call": "mention"
       }
     },
     "10.7554/elife.93060": {
@@ -535,7 +591,11 @@
         "call": "reuse"
       },
       "000020": {
-        "note": "This paper clearly reused data from the Allen Cell Types Database, which, as far as I can tell, does not correspond to Dandiset number 20.",
+        "note": "This paper definitely reused data from the Allen Cell Types database, but it is genuinely unclear whether or not that included the data from Gouwens et al. (2020). The only citation of Gouwens et al. (2020) is in the intro.",
+        "call": "unsure"
+      },
+      "000022": {
+        "note": "Dandiset 000021",
         "call": "neither"
       }
     },
@@ -703,6 +763,12 @@
       },
       "000059": {
         "call": "reuse"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1016/j.neuron.2025.06.001": {
@@ -799,6 +865,14 @@
     },
     "10.1038/s41586-024-07192-8": {
       "000017": {
+        "call": "reuse"
+      },
+      "000021": {
+        "note": "This paper reused data from the Functional Connectivity Stimulus Set, specifically indicating Dandiset 000022. ",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "This paper reused data from the Functional Connectivity Stimulus Set, specifically indicating Dandiset 000022. ",
         "call": "reuse"
       }
     },
@@ -961,6 +1035,12 @@
     "10.1038/s41593-023-01554-7": {
       "000397": {
         "call": "reuse"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1038/s41593-024-01774-5": {
@@ -1027,12 +1107,26 @@
     "10.1073/pnas.2200931119": {
       "000017": {
         "call": "reuse"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1073/pnas.2415695121": {
       "000017": {
         "note": "This paper appears to have gotten their paper data from Figshare rather than DANDI.",
         "call": "reuse"
+      },
+      "000021": {
+        "note": "This paper reused data from a completely different dataset. Siegle et al. 2021 is just a mention.",
+        "call": "mention"
+      },
+      "000022": {
+        "note": "This paper reused data from a completely different dataset. Siegle et al. 2021 is just a mention.",
+        "call": "mention"
       }
     },
     "10.1088/1741-2552/abda0b": {
@@ -1344,6 +1438,12 @@
     "10.1101/2024.02.28.582461": {
       "000166": {
         "call": "reuse"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2024.03.06.583699": {
@@ -1454,6 +1554,14 @@
     "10.1101/2025.01.10.632411": {
       "000939": {
         "call": "reuse"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
       }
     },
     "10.1101/2025.01.29.635443": {
@@ -1641,6 +1749,12 @@
     "10.1371/journal.pone.0312438": {
       "000034": {
         "call": "reuse"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1523/eneuro.0202-21.2021": {
@@ -1861,6 +1975,14 @@
     "10.7554/elife.101506": {
       "000017": {
         "call": "reuse"
+      },
+      "000021": {
+        "note": "This paper specifically mentions using both the Brain Observatory 1.1 stimulus set and the functional connectivity dataset. ",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "This paper specifically mentions using both the Brain Observatory 1.1 stimulus set and the functional connectivity dataset. ",
+        "call": "reuse"
       }
     },
     "10.7554/elife.101850": {
@@ -1960,6 +2082,12 @@
       "000339": {
         "note": "This paper reused data from Ramachandran et al. 2022 via dandiset 000955.",
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1103/6wgv-b9m6": {
@@ -2009,6 +2137,10 @@
     "10.1007/978-3-031-70638-7_2": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "note": "Abstract-only",
+        "call": "neither"
       }
     },
     "10.1007/978-3-032-38398-3_20": {
@@ -2044,6 +2176,14 @@
       },
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper mentions the Brain Observatory dataset and the Functional Connectivity dataset, indicating reuse of both 000021 and 000022. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper mentions the Brain Observatory dataset and the Functional Connectivity dataset, indicating reuse of both 000021 and 000022. "
       }
     },
     "10.1016/j.compbiomed.2023.107783": {
@@ -2054,6 +2194,14 @@
     "10.1016/j.cub.2021.07.062": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "note": "58 mice indicate both 000021 and 000022.",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "58 mice indicate both 000021 and 000022.",
+        "call": "reuse"
       }
     },
     "10.1016/j.cub.2024.06.068": {
@@ -2134,11 +2282,18 @@
       "000166": {
         "note": "This is not data reuse. This is just a figure panel reproduction, which is reprinted exactly.",
         "call": "mention"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1038/s41592-021-01285-2": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse",
+        "note": "Visual Coding Neuropixels"
       }
     },
     "10.1038/s42003-026-10144-9": {
@@ -2186,6 +2341,12 @@
       "000149": {
         "call": "neither",
         "note": "This paper reuses data from IBL Brainwide Map, therefore, it reuses Dandiset 000409. "
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1038/s41592-025-02621-6": {
@@ -2215,7 +2376,8 @@
     },
     "10.1101/2024.11.19.624293": {
       "000020": {
-        "call": "reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.crmeth.2025.101167"
       }
     },
     "10.33915/etd.11808": {
@@ -2250,11 +2412,25 @@
     "10.1093/pnasnexus/pgae078": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2021.06.16.448730": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "note": "This paper looks like it used data from both visual coding Neuropixels and visual coding 2P.",
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "note": "This paper looks like it used data from both visual coding Neuropixels and visual coding 2P.",
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2021.06.18.448989": {
@@ -2270,21 +2446,42 @@
     "10.1101/2023.10.04.560900": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper states that they used data from a total of 32 mice, indicating Dandiset 000021 rather than 000022."
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper states that they used data from a total of 32 mice, indicating Dandiset 000021 rather than 000022."
       }
     },
     "10.1101/2023.11.06.565918": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1038/s41586-025-09544-4"
       }
     },
     "10.1101/2025.05.23.655705": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2025.08.13.670197": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1111/biom.13626": {
@@ -2315,6 +2512,18 @@
     "10.1371/journal.pcbi.1012355": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper mentions specifically the Brain Observatory stimulus 1.1 stimulus set and the functional connectivity stimulus set, indicating reuse of both 000021 and 000022. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper mentions specifically the Brain Observatory stimulus 1.1 stimulus set and the functional connectivity stimulus set, indicating reuse of both 000021 and 000022. "
+      },
+      "000728": {
+        "note": "This paper reused data from the Visual Coding NeuroPixels dataset, indicating Dandiset 000021/000022.",
+        "call": "neither"
       }
     },
     "10.1523/eneuro.0051-23.2023": {
@@ -2335,21 +2544,41 @@
     "10.1523/eneuro.0352-23.2024": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.3389/fncir.2025.1542332": {
       "000050": {
         "call": "neither"
+      },
+      "000022": {
+        "note": "This paper reused data from the Allen Brain Observatory's two-photon dataset (i.e., either Visual Coding 2P or Visual Behavior 2P), neither of which correspond to Dandiset 000022.",
+        "call": "neither"
+      },
+      "000728": {
+        "note": "This paper reused data from the Allen Brain Observatory's two-photon dataset (i.e., either Visual Coding 2P or Visual Behavior 2P).",
+        "call": "ambiguous_reuse"
       }
     },
     "10.52202/085713-4377": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.64898/2026.10.07.757489": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.7554/elife.51675": {
@@ -2360,11 +2589,27 @@
     "10.7554/elife.77907": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper mentions both the Brain Observatory dataset and the functional connectivity dataset. "
+      },
+      "000022": {
+        "note": "This paper mentions both the Brain Observatory dataset and the functional connectivity dataset. ",
+        "call": "reuse"
       }
     },
     "10.7554/elife.85069": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "neither",
+        "note": "This paper mentions specifically the functional connectivity subset, indicating the Dandiset 000022 rather than 000021. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper mentions specifically the functional connectivity subset, indicating the Dandiset 000022 rather than 000021. "
       }
     },
     "10.1038/s41593-025-02168-x": {
@@ -2497,36 +2742,85 @@
     "10.1002/advs.202406224": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "note": "This paper focused on the Brain Observatory 1.1 stimulus set, indicating 000021 instead of 000022.",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "This paper focused on the Brain Observatory 1.1 stimulus set, indicating 000021 instead of 000022.",
+        "call": "neither"
+      },
+      "000728": {
+        "note": "This paper focused on the Brain Observatory 1.1 stimulus set, indicating 000021 instead of 000022.",
+        "call": "neither"
       }
     },
     "10.1007/978-3-031-70638-7_3": {
       "000050": {
+        "call": "neither"
+      },
+      "000728": {
+        "note": "Abstract-only",
         "call": "neither"
       }
     },
     "10.1007/s00422-021-00906-5": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1016/j.cell.2021.03.042": {
       "000050": {
+        "call": "neither"
+      },
+      "000021": {
+        "note": "We used the recordings in which the ”brain_observatory_1.1” stimulus set...",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "We used the recordings in which the ”brain_observatory_1.1” stimulus set...",
         "call": "neither"
       }
     },
     "10.1016/j.isci.2024.111728": {
       "000050": {
         "call": "neither"
+      },
+      "000711": {
+        "call": "reuse"
       }
     },
     "10.1016/j.jmva.2024.105335": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "note": "This paper reused data from Visual Coding Neuropixels, indicating Dandiset 000021/000022.",
+        "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper reused data from Visual Coding Neuropixels, indicating Dandiset 000021/000022."
       }
     },
     "10.1016/j.neuron.2025.11.005": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "note": "This paper reused data from the Allen Institute Visual Coding Neuropixels dataset, indicating 000021/000022.",
+        "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper reused data from the Allen Institute Visual Coding Neuropixels dataset, indicating 000021/000022."
       }
     },
     "10.1038/s41467-022-29200-z": {
@@ -2537,11 +2831,24 @@
     "10.1038/s41467-026-69068-x": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      },
+      "000728": {
+        "note": "This paper reused data from the Allen Institute Visual Coding Neuropixels dataset, indicating 000021/000022.",
+        "call": "neither"
       }
     },
     "10.1038/s41593-025-02128-5": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1038/s42256-021-00342-x": {
@@ -2552,6 +2859,14 @@
     "10.1093/bioinformatics/btae177": {
       "000050": {
         "call": "neither"
+      },
+      "000022": {
+        "note": "These are calcium images indicating visual coding 2P rather than Neuropixels.",
+        "call": "neither"
+      },
+      "000728": {
+        "note": "These are calcium images indicating visual coding 2P rather than Neuropixels.",
+        "call": "reuse"
       }
     },
     "10.1101/2021.01.04.425277": {
@@ -2572,31 +2887,71 @@
     "10.1101/2022.05.24.493230": {
       "000050": {
         "call": "neither"
+      },
+      "000402": {
+        "call": "reuse"
       }
     },
     "10.1101/2022.09.05.506667": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "note": "Ambiguous visual coding.",
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1101/2024.06.24.600438": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "note": "This paper reused data from both the Visual Coding NeuroPixels dataset and the Visual Coding 2P dataset.",
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "note": "This paper reused data from both the Visual Coding NeuroPixels dataset and the Visual Coding 2P dataset.",
+        "call": "ambiguous_reuse"
+      },
+      "000728": {
+        "call": "reuse"
+      },
+      "000017": {
+        "call": "reuse"
       }
     },
     "10.1101/2024.08.13.607787": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1101/2024.10.24.620142": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1101/2025.08.01.668071": {
       "000050": {
         "call": "neither"
+      },
+      "000022": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1371/journal.pcbi.1013385"
       }
     },
     "10.1101/2025.08.08.669442": {
@@ -2612,11 +2967,26 @@
     "10.1101/2025.10.29.685363": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1101/2025.11.05.686897": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      },
+      "000728": {
+        "call": "reuse",
+        "note": "This paper clearly reused 2p data from the Allen Institute. The content of the data makes it clear that it is indeed the Visual Coding 2P project: Specifically all 13 Cre lines are named in the paper and present in the dataset (although the session/subject counts don't match)."
       }
     },
     "10.1103/physreve.106.054313": {
@@ -2627,6 +2997,9 @@
     "10.1109/access.2021.3081118": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1117/12.2677945": {
@@ -2642,11 +3015,25 @@
     "10.1371/journal.pbio.3001534": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "neither",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
       }
     },
     "10.1371/journal.pcbi.1009212": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.1371/journal.pcbi.1010427": {
@@ -2662,16 +3049,35 @@
     "10.1371/journal.pcbi.1013385": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "neither",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
       }
     },
     "10.1371/journal.pcbi.1014123": {
       "000050": {
         "call": "neither"
+      },
+      "000728": {
+        "call": "reuse"
       }
     },
     "10.1371/journal.pone.0356243": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
       }
     },
     "10.1523/eneuro.0491-21.2022": {
@@ -2687,6 +3093,14 @@
     "10.24072/pcjournal.30": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "reuse",
+        "note": "This paper mentions analyzing data from all 58 mice, indicating reuse of both Dandiset 000021 and 000022. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper mentions analyzing data from all 58 mice, indicating reuse of both Dandiset 000021 and 000022."
       }
     },
     "10.3389/fncel.2023.1238777": {
@@ -2702,6 +3116,12 @@
     "10.52202/079017-0364": {
       "000050": {
         "call": "neither"
+      },
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
       }
     },
     "10.7554/elife.100840": {
@@ -2716,6 +3136,18 @@
     },
     "10.7554/elife.69068": {
       "000050": {
+        "call": "neither"
+      },
+      "000021": {
+        "note": "This paper used data both from visual coding Neuropixels and visual coding 2P. This paper specifically states they used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 rather than 000022.",
+        "call": "reuse"
+      },
+      "000728": {
+        "call": "reuse",
+        "note": "This paper used data both from visual coding Neuropixels and visual coding 2P."
+      },
+      "000022": {
+        "note": "This paper used data both from visual coding Neuropixels and visual coding 2P. This paper specifically states they used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 rather than 000022.",
         "call": "neither"
       }
     },
@@ -2949,6 +3381,1792 @@
       "000167": {
         "call": "reuse"
       }
+    },
+    "10.64898/2026.08.04.742876": {
+      "000129": {
+        "call": "reuse"
+      },
+      "000139": {
+        "call": "reuse"
+      },
+      "001201": {
+        "call": "reuse"
+      }
+    },
+    "10.1002/cjs.11790": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1002/cne.25404": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1007/s10827-022-00841-9": {
+      "000021": {
+        "note": "This is a summary of all the abstracts in a conference, not a paper.",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "This is a summary of all the abstracts in a conference, not a paper.",
+        "call": "neither"
+      }
+    },
+    "10.1007/s11071-023-09135-w": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.celrep.2025.115385": {
+      "000021": {
+        "note": "Based on Supplemental Figure S3, this paper reused data from Visual Coding Neuropixels.",
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "note": "Based on Supplemental Figure S3, this paper reused data from Visual Coding Neuropixels.",
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.celrep.2025.115547": {
+      "000021": {
+        "note": "32 mice indicate Dandiset 000021 rather than Dandiset 000022.",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "32 mice indicate Dandiset 000021 rather than Dandiset 000022.",
+        "call": "neither"
+      }
+    },
+    "10.1016/j.cub.2021.06.094": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.cub.2023.10.073": {
+      "000021": {
+        "note": "This paper used the functional connectivity dataset rather than the Brain Observatory 1.1 stimulus set dataset.",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "This paper used the functional connectivity dataset rather than the Brain Observatory 1.1 stimulus set dataset.",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.cub.2024.11.073": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.cub.2026.03.031": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper mentions both the Brain Observatory 1.1 dataset and the functional connectivity dataset, indicating reuse of both datasets."
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper mentions both the Brain Observatory 1.1 dataset and the functional connectivity dataset, indicating reuse of both datasets."
+      }
+    },
+    "10.1016/j.isci.2025.112427": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper states that they used data from a total of 32 mice, indicating Dandiset 000021 rather than 000022."
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper states that they used data from a total of 32 mice, indicating Dandiset 000021 rather than 000022."
+      }
+    },
+    "10.1016/j.isci.2025.114395": {
+      "000021": {
+        "note": "This paper used both stimulus sets, indicating that they reused both 000021 and 000022.",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "This paper used both stimulus sets, indicating that they reused both 000021 and 000022.",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.jneumeth.2025.110443": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.neunet.2024.106423": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.neunet.2025.108528": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.neuron.2021.09.037": {
+      "000021": {
+        "note": "58 mice indicate this paper used both 000021 and 000022.",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "58 mice indicate this paper used both 000021 and 000022.",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.neuron.2022.01.027": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.neuron.2022.04.002": {
+      "000021": {
+        "call": "neither",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
+      }
+    },
+    "10.1016/j.neuron.2023.03.006": {
+      "000021": {
+        "note": "This paper mentions all 58 subjects, indicating reuse of both 000021 and 000022.",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "This paper mentions all 58 subjects, indicating reuse of both 000021 and 000022.",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.neuron.2024.04.020": {
+      "000021": {
+        "note": "This paper mentions all 58 mice, indicating reuse of both 000021 and 000022. ",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "This paper mentions all 58 mice, indicating reuse of both 000021 and 000022. ",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.neuron.2024.05.024": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.neuron.2025.03.030": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      },
+      "000022": {
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only.",
+        "call": "neither"
+      }
+    },
+    "10.1016/j.neuron.2025.05.029": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "note": "Visual coding neuropixels",
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.patter.2026.101590": {
+      "000021": {
+        "note": "This is a mention: Siegle et al. (2021) is only used for quality metrics rather than data.",
+        "call": "mention"
+      }
+    },
+    "10.1038/s41467-021-24456-3": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1038/s41467-024-49704-0": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1038/s41467-024-50563-y": {
+      "000021": {
+        "call": "neither",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
+      }
+    },
+    "10.1038/s41467-025-56733-w": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1038/s41467-025-62202-1": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "note": "Visual coding neuropixels",
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1038/s41467-026-71331-0": {
+      "000021": {
+        "note": "This paper reused data from both Visual Behavior Neuropixels and Visual Coding Neuropixels.",
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "note": "This paper reused data from both Visual Behavior Neuropixels and Visual Coding Neuropixels.",
+        "call": "ambiguous_reuse"
+      },
+      "000713": {
+        "call": "reuse",
+        "note": "This paper reused data from both Visual Behavior Neuropixels and Visual Coding Neuropixels."
+      },
+      "000957": {
+        "call": "reuse"
+      }
+    },
+    "10.1002/hipo.23394": {
+      "000067": {
+        "note": "CRCNS",
+        "call": "reuse"
+      }
+    },
+    "10.1007/s12021-025-09761-2": {
+      "000020": {
+        "note": "\"In this study, we carried out a benchmark of synthetic data augmentation for neuronal subtype prediction using the Allen Cell\nTypes mouse dataset, in which each neuron is annotated by intrinsic electrophysiology alone or by\njoint morphology plus electrophysiology (Gouwens et al., 2019, 2020).\" -- The citation of Gouwens et al. (2020) alongside the Allen Cell Types mouse dataset indicates that they reused data from that project specifically and includes electrophysiology, making this reuse. ",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.bpj.2024.01.025": {
+      "000056": {
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.celrep.2023.113185": {
+      "000022": {
+        "note": "Ambiguous among the Siegle et al. 2021 DANDI sets (000021 and 000022).",
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1016/j.celrep.2024.114763": {
+      "000022": {
+        "note": "This paper reused data from Visual Behavior Neuropixels, which corresponds to Dandiset 000713.",
+        "call": "neither"
+      },
+      "000713": {
+        "call": "reuse",
+        "note": "This paper reused data from Visual Behavior Neuropixels, which corresponds to Dandiset 000713."
+      }
+    },
+    "10.1038/s41467-025-66669-w": {
+      "000713": {
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "Visual behavior neuropixels corresponds to Dandiset 000713.",
+        "call": "neither"
+      }
+    },
+    "10.1038/s41467-026-74822-2": {
+      "000021": {
+        "note": "This paper specifically calls out the functional connectivity stimulus set, indicating they reused data from Dandiset 000022.",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "This paper specifically calls out the functional connectivity stimulus set, indicating they reused data from Dandiset 000022.",
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41586-025-09544-4": {
+      "000021": {
+        "call": "neither",
+        "note": "This paper specifically mentions the functional connectivity stimulus subset, indicating Dandiset 000022."
+      },
+      "000022": {
+        "note": "This paper specifically mentions the functional connectivity stimulus subset, indicating Dandiset 000022.",
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41586-026-10481-z": {
+      "000021": {
+        "call": "neither",
+        "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022."
+      },
+      "000022": {
+        "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022.",
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41593-025-02004-2": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1038/s41593-026-02395-w": {
+      "000021": {
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating Dandiset 000022.",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating Dandiset 000022.",
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41596-022-00768-6": {
+      "000021": {
+        "note": "This paper mentions Dandiset 000021 by number.",
+        "call": "reuse"
+      },
+      "000022": {
+        "note": "This paper mentions Dandiset 000021 by number.",
+        "call": "neither"
+      }
+    },
+    "10.1038/s41598-021-95037-z": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1038/s42003-023-04511-z": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1038/s42003-024-06228-z": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1038/s43588-021-00183-z": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1073/pnas.2305297121": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1073/pnas.2313048121": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1088/1741-2552/ae5ea5": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1088/1742-6596/3147/1/012026": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1093/nsr/nwag420": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1093/pnasnexus/pgae010": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1101/2021.06.09.447638": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1101/2021.06.11.447904": {
+      "000021": {
+        "call": "neither",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
+      }
+    },
+    "10.1101/2021.07.07.451504": {
+      "000021": {
+        "note": "Visual coding neuropixels",
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1101/2021.07.28.454235": {
+      "000021": {
+        "note": "This paper reused unrelated data from Figshare. The only citation of Siegle at all (2021) is a mention",
+        "call": "mention"
+      },
+      "000022": {
+        "note": "This paper reused unrelated data from Figshare. The only citation of Siegle at all (2021) is a mention",
+        "call": "mention"
+      }
+    },
+    "10.1101/2021.08.22.457198": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1101/2023.06.27.546669": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper states that they used data from a total of 32 mice, indicating Dandiset 000021 rather than 000022."
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper states that they used data from a total of 32 mice, indicating Dandiset 000021 rather than 000022."
+      }
+    },
+    "10.1101/2023.08.08.552512": {
+      "000021": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.95449"
+      },
+      "000022": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.95449"
+      }
+    },
+    "10.1101/2023.09.15.558038": {
+      "000021": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.jneumeth.2025.110443"
+      },
+      "000022": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.jneumeth.2025.110443"
+      }
+    },
+    "10.1101/2024.07.09.602783": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1101/2024.08.21.608936": {
+      "000021": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.neuron.2025.03.030"
+      }
+    },
+    "10.1101/2024.08.21.608969": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1101/2024.08.30.610535": {
+      "000021": {
+        "call": "ambiguous_reuse",
+        "note": "This paper reused data from both visual coding neuropixels and visual behavior neuropixels."
+      },
+      "000022": {
+        "note": "This paper reused data from both visual coding neuropixels and visual behavior neuropixels.",
+        "call": "ambiguous_reuse"
+      },
+      "000713": {
+        "call": "reuse",
+        "note": "This paper reused data from both visual coding neuropixels and visual behavior neuropixels."
+      }
+    },
+    "10.1101/2024.11.17.623635": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1101/2024.11.28.625852": {
+      "000021": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.105162"
+      },
+      "000022": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.105162"
+      }
+    },
+    "10.1101/2025.07.24.666654": {
+      "000021": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1038/s41467-026-71331-0"
+      },
+      "000022": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1038/s41467-026-71331-0"
+      }
+    },
+    "10.1101/2025.11.12.688154": {
+      "000021": {
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating Dandiset 000022.",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating Dandiset 000022.",
+        "call": "reuse"
+      }
+    },
+    "10.1109/mwscas53549.2025.11244537": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1126/sciadv.adv5651": {
+      "000021": {
+        "call": "neither",
+        "note": "This paper indicates visual behavior neuropixels, which indicates Dandiset 000713."
+      },
+      "000022": {
+        "note": "This paper indicates visual behavior neuropixels, which indicates Dandiset 000713. ",
+        "call": "neither"
+      },
+      "000713": {
+        "call": "reuse",
+        "note": "This paper indicates visual behavior neuropixels, which indicates Dandiset 000713."
+      }
+    },
+    "10.1152/jn.00066.2022": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1152/jn.00332.2025": {
+      "000021": {
+        "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022.",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022.",
+        "call": "reuse"
+      }
+    },
+    "10.1162/netn_a_00309": {
+      "000021": {
+        "note": "This paper reuses data from Steinmetz et al. 2019. Siegel et al. 2021 is simply a background mention in the introduction.",
+        "call": "mention"
+      },
+      "000022": {
+        "note": "This paper reuses data from Steinmetz et al. 2019. Siegel et al. 2021 is simply a background mention in the introduction.",
+        "call": "mention"
+      }
+    },
+    "10.1371/journal.pcbi.1008386": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1371/journal.pcbi.1009601": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1371/journal.pcbi.1009642": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1371/journal.pcbi.1010764": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      }
+    },
+    "10.1371/journal.pcbi.1011335": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper states that they used data from a total of 32 mice, indicating Dandiset 000021 rather than 000022."
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper states that they used data from a total of 32 mice, indicating Dandiset 000021 rather than 000022."
+      }
+    },
+    "10.1371/journal.pcbi.1011830": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper mentions analysis of all 58 animals, indicating reuse of both 000021 and 000022. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper mentions analysis of all 58 animals, indicating reuse of both 000021 and 000022. "
+      }
+    },
+    "10.1371/journal.pcbi.1012297": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1371/journal.pcbi.1013136": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      }
+    },
+    "10.1371/journal.pcbi.1013138": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1523/eneuro.0073-22.2022": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1523/jneurosci.0808-22.2022": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1523/jneurosci.1895-20.2021": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1523/jneurosci.2158-23.2024": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.1609/aaai.v37i1.25073": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.32470/ccn.2023.1364-0": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper mentions they analyzed the Brain Observatory 1.1 subset, indicating they used data from Dandiset 000021."
+      },
+      "000022": {
+        "note": "This paper mentions they analyzed the Brain Observatory 1.1 subset, indicating they used data from Dandiset 000021.",
+        "call": "neither"
+      }
+    },
+    "10.3389/fncom.2023.1040629": {
+      "000021": {
+        "call": "reuse",
+        "note": "\"both the Brain Observatory and Functional Connectivity stimulus sets were included.\""
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "\"both the Brain Observatory and Functional Connectivity stimulus sets were included.\""
+      }
+    },
+    "10.3389/fncom.2023.1269019": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper indicates that they used data from both the Brain Observatory 1.1 stimulus set and the functional connectivity stimulus set."
+      },
+      "000022": {
+        "note": "This paper indicates that they used data from both the Brain Observatory 1.1 stimulus set and the functional connectivity stimulus set.",
+        "call": "reuse"
+      }
+    },
+    "10.3389/fncom.2025.1715136": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.3389/fninf.2024.1448161": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.3390/math14010031": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.34133/research.1465": {
+      "000021": {
+        "note": "This paper analyzed data both from the Visual Coding dataset, and the Visual Behavior dataset.",
+        "call": "ambiguous_reuse"
+      },
+      "000711": {
+        "call": "reuse",
+        "note": "This paper analyzed data both from the Visual Coding dataset, and the Visual Behavior dataset."
+      },
+      "000713": {
+        "call": "reuse",
+        "note": "This paper analyzed data both from the Visual Coding dataset, and the Visual Behavior dataset."
+      },
+      "000022": {
+        "note": "This paper analyzed data both from the Visual Coding dataset, and the Visual Behavior dataset.",
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.51628/001c.90831": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.52202/085713-2667": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.52202/085713-3968": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.64898/2026.02.04.703681": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.64898/2026.02.07.704588": {
+      "000021": {
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.110966",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.110966",
+        "call": "neither"
+      }
+    },
+    "10.64898/2026.03.06.710130": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      },
+      "000017": {
+        "call": "reuse"
+      }
+    },
+    "10.64898/2026.03.09.710501": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper indicates they reused data from both the Brain Observatory and functional connectivity subsets. "
+      },
+      "000022": {
+        "note": "This paper indicates they reused data from both the Brain Observatory and functional connectivity subsets. ",
+        "call": "reuse"
+      },
+      "000166": {
+        "call": "reuse"
+      }
+    },
+    "10.64898/2026.05.27.728158": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.64898/2026.07.14.732589": {
+      "000021": {
+        "call": "ambiguous_reuse",
+        "note": "This paper clearly reused data from Allen's Visual Coding Neural Pixels, since they cited the Allen SDK and picked units by a quality metric, indicating that they didn't just grab the numbers from the paper."
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.64898/2026.09.03.749154": {
+      "000021": {
+        "call": "neither",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper specifically mentions the functional connectivity dataset, indicating reuse of dataset 000022 rather than 000021. "
+      }
+    },
+    "10.64898/2026.09.29.754885": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper mentions 58 mice, indicating they reused data from both Dandiset 000021 (32 mice) and Dandiset 000022 (26 mice)."
+      },
+      "000022": {
+        "call": "reuse",
+        "note": "This paper mentions 58 mice, indicating they reused data from both Dandiset 000021 (32 mice) and Dandiset 000022 (26 mice)."
+      }
+    },
+    "10.64898/2026.10.05.756590": {
+      "000021": {
+        "note": "\"The datasets used herein are publicly available through the OpenScope program at https://doi.org/10.48324/dandi.000690/0.250326.0015.\"\n\nSiegle et al. is just a mention.",
+        "call": "mention"
+      },
+      "000690": {
+        "call": "reuse",
+        "note": "\"The datasets used herein are publicly available through the OpenScope program at https://doi.org/10.48324/dandi.000690/0.250326.0015.\""
+      },
+      "000022": {
+        "note": "\"The datasets used herein are publicly available through the OpenScope program at https://doi.org/10.48324/dandi.000690/0.250326.0015.\"\n\nSiegle et al. is just a mention.",
+        "call": "mention"
+      }
+    },
+    "10.7554/elife.105162": {
+      "000021": {
+        "call": "reuse",
+        "note": "This paper specifically mentions the Brain Observatory 1.1 dataset with 32 sessions, indicating Dandiset 000021 rather than 000022. "
+      },
+      "000022": {
+        "call": "neither",
+        "note": "This paper specifically mentions the Brain Observatory 1.1 dataset with 32 sessions, indicating Dandiset 000021 rather than 000022. "
+      }
+    },
+    "10.7554/elife.110966": {
+      "000021": {
+        "call": "neither",
+        "note": "This paper reused data from the NeuroPixels visual behavior dataset, indicating Dandiset 000713."
+      },
+      "000022": {
+        "note": "This paper reused data from the NeuroPixels visual behavior dataset, indicating Dandiset 000713. ",
+        "call": "neither"
+      },
+      "000713": {
+        "call": "reuse",
+        "note": "This paper reused data from the NeuroPixels visual behavior dataset, indicating Dandiset 000713."
+      }
+    },
+    "10.7554/elife.61834": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.7554/elife.71969": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.7554/elife.85488": {
+      "000021": {
+        "call": "ambiguous_reuse"
+      },
+      "000022": {
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.7554/elife.95449": {
+      "000021": {
+        "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022. ",
+        "call": "neither"
+      },
+      "000022": {
+        "note": "This paper specifically mentions the functional connectivity subset, indicating Dandiset 000022. ",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2020.09.24.311118": {
+      "000022": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.71969"
+      }
+    },
+    "10.1101/2023.01.17.524451": {
+      "000022": {
+        "note": "This paper reanalyzed data from a previous paper from the same lab, which really has nothing to do with the visual coding Neuropixels project, and Siegle et al. (2021) is only referenced as a mention in the introduction.",
+        "call": "mention"
+      }
+    },
+    "10.1101/2025.06.30.662469": {
+      "000022": {
+        "call": "neither",
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only."
+      },
+      "000021": {
+        "note": "This paper specifically states they only used data from the Brain Observatory 1.1 stimulus set, indicating Dandiset 000021 only.",
+        "call": "reuse"
+      },
+      "000248": {
+        "call": "reuse"
+      }
+    },
+    "10.7554/elife.87169": {
+      "000022": {
+        "call": "reuse",
+        "note": "This paper explicitly mentions all 58 mice, indicating they reused data from both Dandiset 000021 and 000022. "
+      },
+      "000021": {
+        "note": "This paper explicitly mentions all 58 mice, indicating they reused data from both Dandiset 000021 and 000022.",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.celrep.2024.114188": {
+      "000711": {
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.neuron.2024.02.008": {
+      "000711": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2024.05.15.594366": {
+      "000711": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.01.09.632231": {
+      "000711": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1126/sciadv.adw4970"
+      }
+    },
+    "10.1101/2025.05.13.653877": {
+      "000711": {
+        "call": "reuse"
+      }
+    },
+    "10.1126/sciadv.adw4970": {
+      "000711": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.03.03.641129": {
+      "000728": {
+        "note": "Preprint duplicate of https://doi.org/10.1038/s41592-026-03183-x",
+        "call": "neither"
+      }
+    },
+    "10.1609/aaai.v39i1.32111": {
+      "000728": {
+        "note": "The Allen Brain Observatory is only mentioned in contrast with the Sensorium 2023 dataset, which is the one that was actually reanalyzed in this paper. ",
+        "call": "mention"
+      }
+    },
+    "10.1016/j.crmeth.2025.101167": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.heliyon.2023.e20639": {
+      "000020": {
+        "call": "unsure",
+        "note": "This paper is genuinely unclear. It clearly reused data from the Allen Cell Types Database, which could include Dandiset 20, but they don't indicate which particular project they used. Gouwens et al. (2020) is only cited as background to support the point that GABAergic cell types differ in physiological function. So, I am leaving it as unsure."
+      }
+    },
+    "10.1038/s41380-023-02153-5": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41467-023-37477-x": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41586-022-04915-7": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41586-025-08805-6": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s42003-021-02807-6": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s43588-021-00185-x": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1073/pnas.2500048122": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2023.08.09.552547": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2024.12.05.627057": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2024.12.30.630728": {
+      "000020": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1371/journal.pcbi.1014106"
+      },
+      "000008": {
+        "note": "Preprint duplicate of https://doi.org/10.1371/journal.pcbi.1014106",
+        "call": "neither"
+      },
+      "000035": {
+        "note": "Preprint duplicate of https://doi.org/10.1371/journal.pcbi.1014106",
+        "call": "neither"
+      }
+    },
+    "10.1101/2025.02.11.637559": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.02.26.640383": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.03.25.645203": {
+      "000020": {
+        "call": "mention",
+        "note": "This paper reused data from the Allen Cell Types database. However, it lists each cell type it used and the appropriate paper that that cell type corresponds to in a table, which does not include Gouwens et al. 2020. All of the references to Gouwens et al. 2020: there are two in the introduction, which are background mentions, and one in the database section, but it simply references the paper as another example of a group that analyzed data from the Allen Cell Types database, making this a mention. "
+      }
+    },
+    "10.1111/rssc.12494": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1186/s13073-023-01248-6": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1371/journal.pcbi.1011509": {
+      "000020": {
+        "call": "unsure",
+        "note": "This paper definitely reused data from the Allen Cell Types database, but it is genuinely unclear whether or not that included the data from Gouwens et al. (2020). The only citation of Gouwens et al. (2020) is in the intro."
+      }
+    },
+    "10.35376/10324/55194": {
+      "000020": {
+        "note": "This paper definitely reused data from the Allen Cell Types database, but it is genuinely unclear whether or not that included the data from Gouwens et al. (2020). The only citation of Gouwens et al. (2020) is in the intro.",
+        "call": "unsure"
+      }
+    },
+    "10.64898/2026.07.09.737344": {
+      "000020": {
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.cub.2024.05.048": {
+      "000056": {
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.isci.2024.111585": {
+      "000402": {
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.isci.2026.115976": {
+      "000149": {
+        "note": "This paper reused data from the IBL Brainwide Map and Reproducible behavior dataset, indicating both Dandiset 000409 and 000045.",
+        "call": "neither"
+      },
+      "000045": {
+        "note": "This paper reused data from the IBL Brainwide Map and Reproducible behavior dataset, indicating both Dandiset 000409 and 000045.",
+        "call": "reuse"
+      },
+      "000409": {
+        "note": "This paper reused data from the IBL Brainwide Map and Reproducible behavior dataset, indicating both Dandiset 000409 and 000045.",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.neuroimage.2021.118485": {
+      "000056": {
+        "note": "This paper got their data from CRCNS rather than DANDI.",
+        "call": "reuse"
+      }
+    },
+    "10.1016/j.neuron.2025.02.006": {
+      "000251": {
+        "note": "This paper reused data from Eshel et al. (2015) and Dabney et al. (2020), whereas Kim et al. (2020) is just a background mention.",
+        "call": "mention"
+      }
+    },
+    "10.1016/j.xcrp.2026.103550": {
+      "000017": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41467-024-49703-1": {
+      "000056": {
+        "note": "This paper reused data from CRCNS rather than DANDI.",
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41467-025-64231-2": {
+      "000618": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41586-026-10350-9": {
+      "000149": {
+        "note": "This paper reused data from IBL Brainwide Map, indicating Dandiset 000409. ",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from IBL Brainwide Map, indicating Dandiset 000409. ",
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41586-026-10528-1": {
+      "000044": {
+        "note": "This paper reused data from CRCNS rather than DANDI.",
+        "call": "reuse"
+      },
+      "000054": {
+        "note": "This paper actually reused data from DANDI.",
+        "call": "reuse"
+      },
+      "000128": {
+        "note": "This Dandiset is mentioned explicitly.",
+        "call": "reuse"
+      },
+      "000129": {
+        "note": "This DANDI set is mentioned explicitly.",
+        "call": "reuse"
+      },
+      "000127": {
+        "note": "This DANDI set is mentioned explicitly.",
+        "call": "reuse"
+      },
+      "000138": {
+        "note": "Given that the other MC_Maze Dandisets are mentioned explicitly in this paper, this Dandiset was probably not used.",
+        "call": "neither"
+      },
+      "000139": {
+        "note": "Given that the other MC_Maze Dandisets are mentioned explicitly in this paper, this Dandiset was probably not used.",
+        "call": "neither"
+      },
+      "000140": {
+        "note": "Given that the other MC_Maze Dandisets are mentioned explicitly in this paper, this Dandiset was probably not used.",
+        "call": "neither"
+      },
+      "001055": {
+        "note": "Given that the other MC_Maze Dandisets are mentioned explicitly in this paper, this Dandiset was probably not used.",
+        "call": "neither"
+      }
+    },
+    "10.1038/s41592-022-01675-0": {
+      "000128": {
+        "note": "As far as I can tell, \"neural population dynamics during reaching\" is not even cited by this paper. Not sure what happened here.",
+        "call": "neither"
+      },
+      "000138": {
+        "note": "As far as I can tell, \"neural population dynamics during reaching\" is not even cited by this paper. Not sure what happened here.",
+        "call": "neither"
+      },
+      "000139": {
+        "note": "As far as I can tell, \"neural population dynamics during reaching\" is not even cited by this paper. Not sure what happened here.",
+        "call": "neither"
+      },
+      "000140": {
+        "note": "As far as I can tell, \"neural population dynamics during reaching\" is not even cited by this paper. Not sure what happened here.",
+        "call": "neither"
+      }
+    },
+    "10.1038/s41592-026-03183-x": {
+      "000168": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41593-025-02190-z": {
+      "000017": {
+        "note": "This model reasoning is completely unrelated to the Steinmetz et al. 2019 paper and only discusses the IBL brain-wide map, which is a good example of how models get confused when data is reused from a different source. ",
+        "call": "mention"
+      },
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2023.09.21.558869": {
+      "000045": {
+        "call": "neither"
+      },
+      "000409": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2024.11.05.622159": {
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.07.11.664420": {
+      "000045": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.52202/085713-2644": {
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      },
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      }
+    },
+    "10.64898/2025.12.20.695676": {
+      "000409": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s43588-025-00915-5": {
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000017": {
+        "call": "reuse"
+      },
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2023.12.22.572441": {
+      "000149": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from an IBL Brain-wide map indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41467-024-51393-8": {
+      "000409": {
+        "note": "This paper mentions that they only used the behavioral data from the IBL brain-wide map, indicating Dandiset 000045.",
+        "call": "neither"
+      },
+      "000045": {
+        "note": "This paper mentions that they only used the behavioral data from the IBL brain-wide map, indicating Dandiset 000045.",
+        "call": "reuse"
+      }
+    },
+    "10.1088/1741-2552/acf61d": {
+      "000618": {
+        "note": "The references section is cut off on this preprint, and so I cannot tell which datasets they actually used.",
+        "call": "neither"
+      }
+    },
+    "10.1088/1741-2552/ad0651": {
+      "000070": {
+        "call": "neither",
+        "note": "In this paper, we use data from the Neural Latents Benchmark based on the NLP leaderboard Dandisets 000127, 000128, 000129, and 000130 are indicated."
+      },
+      "000127": {
+        "note": "In this paper, we use data from the Neural Latents Benchmark based on the NLP leaderboard Dandisets 000127, 000128, 000129, and 000130 are indicated.",
+        "call": "reuse"
+      },
+      "000128": {
+        "note": "In this paper, we use data from the Neural Latents Benchmark based on the NLP leaderboard Dandisets 000127, 000128, 000129, and 000130 are indicated.",
+        "call": "reuse"
+      },
+      "000129": {
+        "note": "In this paper, we use data from the Neural Latents Benchmark based on the NLP leaderboard Dandisets 000127, 000128, 000129, and 000130 are indicated.",
+        "call": "reuse"
+      },
+      "000130": {
+        "note": "In this paper, we use data from the Neural Latents Benchmark based on the NLP leaderboard Dandisets 000127, 000128, 000129, and 000130 are indicated.",
+        "call": "reuse"
+      },
+      "000138": {
+        "note": "In this paper, we use data from the Neural Latents Benchmark based on the NLP leaderboard Dandisets 000127, 000128, 000129, and 000130 are indicated.",
+        "call": "neither"
+      },
+      "000139": {
+        "note": "In this paper, we use data from the Neural Latents Benchmark based on the NLP leaderboard Dandisets 000127, 000128, 000129, and 000130 are indicated.",
+        "call": "neither"
+      },
+      "000140": {
+        "note": "In this paper, we use data from the Neural Latents Benchmark based on the NLP leaderboard Dandisets 000127, 000128, 000129, and 000130 are indicated.",
+        "call": "neither"
+      },
+      "000125": {
+        "note": "In this paper, we use data from the Neural Latents Benchmark based on the NLP leaderboard Dandisets 000127, 000128, 000129, and 000130 are indicated.",
+        "call": "neither"
+      }
+    },
+    "10.1093/pnasnexus/pgaf320": {
+      "000056": {
+        "note": "This paper got their data from CRCNS rather than DANDI.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2021.06.27.450063": {
+      "000056": {
+        "note": "This paper got their data from CRCNS rather than DANDI. ",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2022.05.11.490308": {
+      "000056": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2022.06.17.496618": {
+      "000060": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1038/s41467-023-38529-y"
+      }
+    },
+    "10.1101/2023.03.14.532674": {
+      "000402": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2023.04.20.537644": {
+      "000575": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2023.10.15.562381": {
+      "000056": {
+        "note": "Preprint duplicate of https://doi.org/10.52202/075280-2976",
+        "call": "neither"
+      }
+    },
+    "10.1101/2023.11.21.568067": {
+      "000056": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2024.06.07.597950": {
+      "000045": {
+        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000149": {
+        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.03.30.645770": {
+      "000149": {
+        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.05.02.651955": {
+      "000149": {
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.neuroscience.2026.02.010",
+        "call": "neither"
+      },
+      "000045": {
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.neuroscience.2026.02.010",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.neuroscience.2026.02.010",
+        "call": "neither"
+      }
+    },
+    "10.64898/2025.12.31.697246": {
+      "000149": {
+        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "call": "reuse",
+        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409."
+      }
+    },
+    "10.7554/elife.110417": {
+      "000149": {
+        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
+        "call": "neither"
+      },
+      "000409": {
+        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.02.02.634313": {
+      "000954": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.04.15.648462": {
+      "000970": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.04.20.649482": {
+      "000129": {
+        "note": "This paper got their data from Zenodo rather than DANDI.",
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.07.22.666242": {
+      "000618": {
+        "call": "reuse"
+      }
+    },
+    "10.1109/tnsre.2025.3574917": {
+      "000618": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.08.27.672728": {
+      "000056": {
+        "call": "reuse"
+      }
+    },
+    "10.1101/2025.09.08.671383": {
+      "000351": {
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.109428"
+      }
+    },
+    "10.1101/2025.10.17.682993": {
+      "000167": {
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.109405",
+        "call": "neither"
+      }
+    },
+    "10.1101/2025.11.12.688086": {
+      "000056": {
+        "note": "This paper got their data from CRCNS rather than DANDI.",
+        "call": "reuse"
+      }
+    },
+    "10.1109/access.2026.3686387": {
+      "000127": {
+        "note": "This paper got their data from Dryad rather than DANDI.",
+        "call": "reuse"
+      }
+    },
+    "10.1109/tnsre.2026.3689342": {
+      "000402": {
+        "call": "reuse"
+      }
+    },
+    "10.64898/2026.06.07.730704": {
+      "000402": {
+        "call": "reuse"
+      }
+    },
+    "10.1371/journal.pcbi.1010340": {
+      "000251": {
+        "note": "This paper appears to use figures from Kim et al. 2020 rather than data.",
+        "call": "mention"
+      }
+    },
+    "10.1371/journal.pcbi.1011768": {
+      "000056": {
+        "note": "This paper reused data from CRCNS rather than DANDI.",
+        "call": "reuse"
+      }
+    },
+    "10.1523/eneuro.0470-21.2023": {
+      "000056": {
+        "note": "This paper reused data from CRCNS rather than DANDI. ",
+        "call": "reuse"
+      }
+    },
+    "10.1523/jneurosci.2515-21.2022": {
+      "000056": {
+        "note": "This paper reused data from CRCNS rather than DANDI.",
+        "call": "reuse"
+      }
+    },
+    "10.64898/2026.07.16.738953": {
+      "000056": {
+        "call": "reuse"
+      }
+    },
+    "10.1523/eneuro.0215-23.2023": {
+      "000292": {
+        "note": "Ambiguous reuse of the 000292/000293 pair.",
+        "call": "ambiguous_reuse"
+      },
+      "000293": {
+        "note": "Ambiguous reuse of the 000292/000293 pair.",
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.3171/2023.7.jns23885": {
+      "000465": {
+        "note": "This paper simply reproduced figure panels rather than reusing data.",
+        "call": "mention"
+      },
+      "000554": {
+        "note": "This paper simply reproduced figure panels rather than reusing data.",
+        "call": "mention"
+      }
+    },
+    "10.3389/fninf.2023.1099510": {
+      "000221": {
+        "call": "reuse"
+      }
+    },
+    "10.52202/075280-2351": {
+      "000121": {
+        "call": "reuse"
+      }
+    },
+    "10.52202/075280-3523": {
+      "000129": {
+        "call": "reuse"
+      }
+    },
+    "10.52202/085713-1205": {
+      "000350": {
+        "call": "reuse"
+      }
+    },
+    "10.5607/en23020": {
+      "000060": {
+        "note": "This paper reuses data from Li et al. (2014), whereas Finkelstein et al. (2021) is just a mention, a background mention in the introduction.",
+        "call": "mention"
+      }
+    },
+    "10.64898/2026.04.02.716126": {
+      "000127": {
+        "call": "reuse"
+      }
+    },
+    "10.64898/2026.07.25.740738": {
+      "000953": {
+        "call": "reuse"
+      }
+    },
+    "10.64898/2026.09.04.749537": {
+      "000128": {
+        "note": "Ambiguous MC Maze",
+        "call": "ambiguous_reuse"
+      },
+      "000138": {
+        "note": "Ambiguous MC Maze",
+        "call": "ambiguous_reuse"
+      },
+      "000139": {
+        "note": "Ambiguous MC Maze",
+        "call": "ambiguous_reuse"
+      },
+      "000140": {
+        "note": "Ambiguous MC Maze",
+        "call": "ambiguous_reuse"
+      }
+    },
+    "10.64898/2026.09.18.752621": {
+      "000636": {
+        "note": "This paper mentions Dandiset 000636 by number.",
+        "call": "reuse"
+      }
+    },
+    "10.64898/2026.10.01.755588": {
+      "000574": {
+        "call": "reuse",
+        "note": "This paper reanalyzed DANDI data from the OpenNeuro dataset 004752, which corresponds to a superset of the DANDI dataset 000574. (9 subjects shared). Based on the usual policy, this counts as reuse."
+      }
+    },
+    "10.7554/elife.108159": {
+      "000776": {
+        "call": "reuse"
+      }
+    },
+    "10.7554/elife.109428": {
+      "000351": {
+        "call": "reuse"
+      }
+    },
+    "10.7554/elife.95802": {
+      "000351": {
+        "call": "reuse"
+      }
+    },
+    "10.1038/s41467-023-38529-y": {
+      "000060": {
+        "call": "reuse"
+      }
     }
   },
   "added": {
@@ -2965,6 +5183,69 @@
     "10.64898/2026.03.06.709637": {
       "001209": {
         "dandiset_name": "FALCON Benchmark M1-B: primary motor cortex recordings in primate during reach-to-grasp task"
+      }
+    },
+    "10.1038/s41467-026-71331-0": {
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
+      }
+    },
+    "10.1038/s41467-025-66669-w": {
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
+      }
+    },
+    "10.34133/research.1465": {
+      "000711": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Optical Physiology"
+      },
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
+      }
+    },
+    "10.64898/2026.10.05.756590": {
+      "000690": {
+        "dandiset_name": "Allen Institute Openscope - Vision2Hippocampus project"
+      }
+    },
+    "10.7554/elife.69068": {
+      "000728": {
+        "dandiset_name": "Allen Institute - Visual Coding - Optical Physiology"
+      }
+    },
+    "10.1101/2024.08.30.610535": {
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
+      }
+    },
+    "10.1126/sciadv.adv5651": {
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
+      }
+    },
+    "10.7554/elife.110966": {
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
+      }
+    },
+    "10.1016/j.jmva.2024.105335": {
+      "000021": {
+        "dandiset_name": "Allen Institute - Visual Coding - Neuropixels (Brain Observatory 1.1 Stimulus Set)"
+      }
+    },
+    "10.1016/j.neuron.2025.11.005": {
+      "000021": {
+        "dandiset_name": "Allen Institute - Visual Coding - Neuropixels (Brain Observatory 1.1 Stimulus Set)"
+      }
+    },
+    "10.64898/2025.12.31.697246": {
+      "000409": {
+        "dandiset_name": "IBL - Brain Wide Map"
+      }
+    },
+    "10.1016/j.celrep.2024.114763": {
+      "000713": {
+        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
       }
     }
   }
