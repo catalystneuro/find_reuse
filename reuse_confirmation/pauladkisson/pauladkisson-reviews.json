@@ -2376,7 +2376,8 @@
     },
     "10.1101/2024.11.19.624293": {
       "000020": {
-        "call": "reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.crmeth.2025.101167"
       }
     },
     "10.33915/etd.11808": {
@@ -2460,7 +2461,8 @@
         "call": "neither"
       },
       "000728": {
-        "call": "reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1038/s41586-025-09544-4"
       }
     },
     "10.1101/2025.05.23.655705": {
@@ -2948,7 +2950,8 @@
         "call": "neither"
       },
       "000022": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1371/journal.pcbi.1013385"
       }
     },
     "10.1101/2025.08.08.669442": {
@@ -3898,18 +3901,22 @@
     },
     "10.1101/2023.08.08.552512": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.95449"
       },
       "000022": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.95449"
       }
     },
     "10.1101/2023.09.15.558038": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.jneumeth.2025.110443"
       },
       "000022": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.jneumeth.2025.110443"
       }
     },
     "10.1101/2024.07.09.602783": {
@@ -3922,7 +3929,8 @@
     },
     "10.1101/2024.08.21.608936": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.neuron.2025.03.030"
       }
     },
     "10.1101/2024.08.21.608969": {
@@ -3957,18 +3965,22 @@
     },
     "10.1101/2024.11.28.625852": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.105162"
       },
       "000022": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.105162"
       }
     },
     "10.1101/2025.07.24.666654": {
       "000021": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1038/s41467-026-71331-0"
       },
       "000022": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1038/s41467-026-71331-0"
       }
     },
     "10.1101/2025.11.12.688154": {
@@ -4257,20 +4269,12 @@
     },
     "10.64898/2026.02.07.704588": {
       "000021": {
-        "note": "This paper reused data from the visual behavior dataset rather than visual coding, indicating Dandisets 000711 and 000713.",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.110966",
         "call": "neither"
       },
       "000022": {
-        "note": "This paper reused data from the visual behavior dataset rather than visual coding, indicating Dandisets 000711 and 000713.",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.110966",
         "call": "neither"
-      },
-      "000711": {
-        "call": "reuse",
-        "note": "This paper reused data from the visual behavior dataset rather than visual coding, indicating Dandisets 000711 and 000713."
-      },
-      "000713": {
-        "call": "reuse",
-        "note": "This paper reused data from the visual behavior dataset rather than visual coding, indicating Dandisets 000711 and 000713."
       }
     },
     "10.64898/2026.03.06.710130": {
@@ -4408,7 +4412,8 @@
     },
     "10.1101/2020.09.24.311118": {
       "000022": {
-        "call": "ambiguous_reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.71969"
       }
     },
     "10.1101/2023.01.17.524451": {
@@ -4457,7 +4462,8 @@
     },
     "10.1101/2025.01.09.632231": {
       "000711": {
-        "call": "reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1126/sciadv.adw4970"
       }
     },
     "10.1101/2025.05.13.653877": {
@@ -4540,7 +4546,16 @@
     },
     "10.1101/2024.12.30.630728": {
       "000020": {
-        "call": "reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1371/journal.pcbi.1014106"
+      },
+      "000008": {
+        "note": "Preprint duplicate of https://doi.org/10.1371/journal.pcbi.1014106",
+        "call": "neither"
+      },
+      "000035": {
+        "note": "Preprint duplicate of https://doi.org/10.1371/journal.pcbi.1014106",
+        "call": "neither"
       }
     },
     "10.1101/2025.02.11.637559": {
@@ -4862,7 +4877,8 @@
     },
     "10.1101/2022.06.17.496618": {
       "000060": {
-        "call": "reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.1038/s41467-023-38529-y"
       }
     },
     "10.1101/2023.03.14.532674": {
@@ -4877,8 +4893,8 @@
     },
     "10.1101/2023.10.15.562381": {
       "000056": {
-        "note": "This is reuse, but from CRCNS rather than DANDI, by the way. The citation numbers are incorrect on the review dashboard, so something to flag. ",
-        "call": "reuse"
+        "note": "Preprint duplicate of https://doi.org/10.52202/075280-2976",
+        "call": "neither"
       }
     },
     "10.1101/2023.11.21.568067": {
@@ -4912,16 +4928,16 @@
     },
     "10.1101/2025.05.02.651955": {
       "000149": {
-        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.neuroscience.2026.02.010",
         "call": "neither"
       },
       "000045": {
-        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.neuroscience.2026.02.010",
         "call": "neither"
       },
       "000409": {
-        "note": "This paper reused data from the International Brain Laboratory Brainwide Map dataset, indicating Dandiset 000409.",
-        "call": "reuse"
+        "note": "Preprint duplicate of https://doi.org/10.1016/j.neuroscience.2026.02.010",
+        "call": "neither"
       }
     },
     "10.64898/2025.12.31.697246": {
@@ -4977,12 +4993,13 @@
     },
     "10.1101/2025.09.08.671383": {
       "000351": {
-        "call": "reuse"
+        "call": "neither",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.109428"
       }
     },
     "10.1101/2025.10.17.682993": {
       "000167": {
-        "note": "This paper references Dandiset 000167 explicitly.",
+        "note": "Preprint duplicate of https://doi.org/10.7554/elife.109405",
         "call": "reuse"
       }
     },
@@ -5137,6 +5154,11 @@
       "000351": {
         "call": "reuse"
       }
+    },
+    "10.1038/s41467-023-38529-y": {
+      "000060": {
+        "call": "reuse"
+      }
     }
   },
   "added": {
@@ -5166,14 +5188,6 @@
       }
     },
     "10.34133/research.1465": {
-      "000711": {
-        "dandiset_name": "Allen Institute - Visual Behavior - Optical Physiology"
-      },
-      "000713": {
-        "dandiset_name": "Allen Institute - Visual Behavior - Neuropixels"
-      }
-    },
-    "10.64898/2026.02.07.704588": {
       "000711": {
         "dandiset_name": "Allen Institute - Visual Behavior - Optical Physiology"
       },
